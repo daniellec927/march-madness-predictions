@@ -37,4 +37,3 @@ The data is also available directly from the
 
 The initial data-merge and EDA build on
 [this public Kaggle notebook](https://www.kaggle.com/code/d1ffic00lt/full-data-merge-eda).
-AI coding assistants were used to help write and debug parts of the code (not the analysis).
